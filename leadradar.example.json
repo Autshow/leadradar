@@ -1,0 +1,101 @@
+{
+  "db": "~/.local/share/leadradar/leadradar.db",
+  "report": "~/.local/share/leadradar/report.html",
+  "drox_url": "http://127.0.0.1:8787",
+  "drox_model": "flint",
+  "drox_timeout_seconds": 120,
+  "timeout_seconds": 15,
+  "fetch_limit": 100,
+  "user_agent": "leadradar/1.0 (+https://github.com/Autshow/leadradar)",
+  "sources": {
+    "remoteok": true,
+    "remotive": true,
+    "weworkremotely": true
+  },
+  "profile": {
+    "name": "Autshow",
+    "headline": "Backend & automation engineer \u2014 Python, AI gateways, n8n",
+    "portfolio": "https://github.com/Autshow",
+    "skills": [
+      "Python",
+      "FastAPI",
+      "SQLite",
+      "REST APIs",
+      "LLM",
+      "AI",
+      "OpenAI",
+      "n8n",
+      "automation",
+      "workflow",
+      "backend",
+      "scraping",
+      "Git",
+      "Linux",
+      "Docker",
+      "JavaScript",
+      "Node.js",
+      "cloud",
+      "CI/CD",
+      "data pipeline",
+      "integrations",
+      "Zapier"
+    ],
+    "weights": {
+      "python": 5,
+      "n8n": 6,
+      "automation": 5,
+      "llm": 5,
+      "ai": 3,
+      "backend": 5,
+      "api": 3,
+      "sqlite": 4,
+      "docker": 3,
+      "fastapi": 5,
+      "scraping": 4,
+      "workflow": 5,
+      "openai": 4,
+      "chatbot": 4,
+      "agent": 4,
+      "integrations": 4,
+      "zapier": 3,
+      "make.com": 2
+    },
+    "exclude": [
+      "unpaid",
+      "commission only",
+      "equity only",
+      "intern",
+      "sales engineer",
+      "account executive",
+      "sales representative"
+    ],
+    "title_boost": {
+      "engineer": 6,
+      "developer": 6,
+      "automation": 8,
+      "ai": 6,
+      "backend": 6,
+      "python": 8,
+      "integrations": 5,
+      "platform": 4,
+      "software": 4
+    },
+    "location_allow": [
+      "anywhere",
+      "worldwide",
+      "remote",
+      "emea",
+      "europe",
+      "asia",
+      "utc"
+    ],
+    "location_block": [
+      "us only",
+      "usa only",
+      "us-only",
+      "united states only",
+      "canada only",
+      "onsite"
+    ]
+  }
+}
